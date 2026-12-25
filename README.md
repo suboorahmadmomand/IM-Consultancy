@@ -1,32 +1,44 @@
-# IM Consultancy — Premium Website (Customized)
+# IM Consultancy Education Portal — Türkiye-first starter
 
-Customized for:
+This is the first implementation package for `imeconsultancy.org`, based on the existing IM Consultancy brand package.
+
+## Included
+- Responsive trilingual (English / Pashto / Dari) public directory interface.
+- Türkiye-first university directory prototype with search and city/type filters.
+- Official university links for six initial sample records.
+- Official national resources: Study in Türkiye, YÖK Atlas and Türkiye Scholarships.
+- Student enquiry form demonstration that prepares an email to `info@imeconsultancy.org`.
+- `schema.sql`: initial Cloudflare D1 relational schema for countries, universities, programmes, scholarships, enquiries, admin users and media.
+- `data/universities-tr.json`: seed records for the initial six universities.
+- Existing IM Consultancy logo asset.
+
+## Important implementation status
+This package is a **frontend prototype plus database schema/seed starter**, not a live production backend. The enquiry form currently opens the visitor's email application; it does not save enquiries. No `/admin` login is enabled yet. Do not collect real student applications or sensitive documents until the Worker API, D1 database, R2 storage, secure administrator authentication, spam protection and privacy controls have been configured and tested.
+
+The six universities are a small starter sample, not a complete Turkish university catalogue. The directory should be expanded using the official Council of Higher Education / Study in Türkiye resources and each institution's own website. Programme names, fees, deadlines and admission criteria must be verified individually and stored with source URLs and verification dates. `partner_status` remains `unconfirmed` and `admissions_support` remains `not_assessed` until IM Consultancy confirms these details.
+
+## Local preview
+Open `index.html` in a modern browser. Internet access is required for the remote fonts and hero image. The logo is stored locally at `assets/im-consultancy-logo.webp`.
+
+## Cloudflare deployment outline
+1. Upload the contents of this folder to the existing GitHub repository's production branch.
+2. Confirm Cloudflare Pages is connected to that repository and deploys the intended branch.
+3. Create a Cloudflare D1 database and apply `schema.sql` using Wrangler or the Cloudflare dashboard.
+4. Create a Worker/Pages Functions API for public directory reads and validated enquiry submissions.
+5. Configure R2 for media uploads.
+6. Implement administrator authentication using a strong password hash, secure session cookies, CSRF protection, rate limiting and audit logging. Store secrets as Cloudflare secrets, never in frontend code.
+7. Replace the demonstration mailto form with the API endpoint and test the full submission workflow.
+
+## Planned routes
+- `/` public portal
+- `/universities` directory (future route)
+- `/universities/:slug` profile (future route)
+- `/programmes` catalogue (future route)
+- `/partners` confirmed partners (future route)
+- `/admin` administrator dashboard (not yet enabled)
+
+## Brand and contact
 - Email: info@imeconsultancy.org
 - WhatsApp: +93 740 016 987
 - Office: Kabul, Afghanistan
-- Study destinations: Türkiye, Germany, Finland
-- Services: University Admission, Scholarship Guidance, Visa Guidance, International Partnerships, Student Consultation
-
-## Deploy to your existing Cloudflare Pages project
-
-1. Download and extract this ZIP.
-2. Upload `index.html` to the root of your existing GitHub repository, replacing the old `index.html`.
-3. Commit the change to the production branch (likely `main`).
-4. In Cloudflare Dashboard → Workers & Pages → your project → Deployments, wait for the new deployment to finish.
-5. Test https://imeconsultancy.org/ and the mobile layout.
-
-This is a static HTML/CSS/JavaScript site with no build command. Keep the Cloudflare Pages output directory set to the repository root (typically `.`). Do not change Namecheap nameservers, DNS records, or the existing custom-domain configuration for this update.
-
-## Enquiry form and privacy
-
-The enquiry form currently opens the visitor's email application and prepares a message to info@imeconsultancy.org. It does not store or transmit student data to a database. Before collecting actual student applications, connect a form backend/provider and publish an appropriate privacy notice. Do not request passport scans or other sensitive documents through this starter form.
-
-## Content and images
-
-Review all wording before launch. Only advertise services, destinations, university partnerships, scholarship opportunities, or outcomes that IM Consultancy actually provides and can verify. The template uses externally hosted Unsplash images and Google Fonts; replace them with properly licensed or owned assets if desired.
-
-
-## Brand identity update
-- The supplied IM Consultancy Services logo is included at `assets/im-consultancy-logo.webp`.
-- Website colors now follow the logo: navy blue `#0A1C30`, olive green `#526B3F` (lighter accent `#718A5B`), and white.
-- The logo is used in the header and footer. Keep the `assets` folder alongside `index.html` when deploying.
+- Brand palette: navy `#0A1C30`, olive `#526B3F`, olive-light `#718A5B`, white.
