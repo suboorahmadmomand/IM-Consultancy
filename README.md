@@ -54,3 +54,16 @@ Open `index.html` in a modern browser. Internet access is required for the remot
 - The enquiry form remains a mailto demonstration. No admin dashboard, database-connected enquiry storage or live admissions integration is included in this static package.
 
 Upload the contents of this ZIP into the root of the GitHub repository (not the ZIP file itself), preserving the `assets/` and `data/` folders. Cloudflare Pages should deploy from the connected branch after the commit.
+
+
+## Finland destination (Version 3)
+
+- `finland.html` adds the third destination with the same responsive IM Consultancy design and English / Pashto / Dari interface.
+- `data/universities-fi.json` contains a curated starter directory of 17 institutions: research universities and universities of applied sciences, with official institution links and source/verification fields.
+- `data/finland-sources.json` records official national information sources.
+- The Türkiye and Germany pages now include Finland in the main navigation and destination selector.
+- National resources include Study in Finland, Studyinfo.fi, official admissions guidance, scholarship guidance and the Finnish Immigration Service (Migri).
+- The directory is not a complete list. Studyinfo.fi is the official national programme and institution search portal; verify each programme, entry requirement, fee and deadline with the institution before applying.
+- The enquiry form remains a mailto demonstration; no database-backed submissions or admin dashboard are included.
+
+Upload all extracted files to the repository root, preserving `assets/` and `data/`. Replace the updated `index.html` and `germany.html`, and add `finland.html` plus the new Finland data files.
