@@ -42,3 +42,15 @@ Open `index.html` in a modern browser. Internet access is required for the remot
 - WhatsApp: +93 740 016 987
 - Office: Kabul, Afghanistan
 - Brand palette: navy `#0A1C30`, olive `#526B3F`, olive-light `#718A5B`, white.
+
+
+## Germany destination (Version 2)
+
+- `germany.html` is the new trilingual Germany destination page.
+- `data/universities-de.json` contains the curated starter directory (16 institutions), official institution links, source fields and a last-verified date.
+- `index.html` remains the Türkiye page; both destination pages now link to each other.
+- Germany resources include DAAD Study Guide Germany, Hochschulkompass and DAAD scholarship information.
+- The directory is a curated starter sample, not a complete national catalogue. Use the official resources to search the full range of institutions and programmes.
+- The enquiry form remains a mailto demonstration. No admin dashboard, database-connected enquiry storage or live admissions integration is included in this static package.
+
+Upload the contents of this ZIP into the root of the GitHub repository (not the ZIP file itself), preserving the `assets/` and `data/` folders. Cloudflare Pages should deploy from the connected branch after the commit.
